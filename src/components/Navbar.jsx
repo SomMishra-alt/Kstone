@@ -32,14 +32,14 @@ const Navbar = ({ onNavigateSection }) => {
   };
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled || mobileMenuOpen ? 'glass-panel py-3.5 shadow-sm' : 'bg-transparent py-5'}`}>
-      <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled || mobileMenuOpen ? 'glass-panel py-3 sm:py-3.5 shadow-sm' : 'bg-transparent py-4 sm:py-5'}`}>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center gap-3">
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, 'home')}
-          className="focus:outline-none"
+          className="focus:outline-none min-w-0"
         >
-          <BrandLogo sizeClass="w-8 h-8 md:w-9 md:h-9" textSizeClass="text-lg md:text-xl" />
+          <BrandLogo sizeClass="w-8 h-8 md:w-9 md:h-9" textSizeClass="text-base sm:text-lg md:text-xl whitespace-nowrap" />
         </a>
 
         {/* Desktop Navigation */}

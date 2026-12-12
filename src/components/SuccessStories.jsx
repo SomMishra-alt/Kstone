@@ -165,7 +165,7 @@ const getCompanyBadgeStyle = (company) => {
 const TestimonialCard = ({ testimonial, onSelect }) => (
   <div 
     onClick={() => onSelect(testimonial)}
-    className="w-[320px] sm:w-[380px] md:w-[410px] shrink-0 p-6 md:p-7 rounded-2xl bg-white border border-[#d2eddb] shadow-sm hover:shadow-xl hover:border-emerald-300 hover:-translate-y-1 transition-all duration-300 mr-5 flex flex-col justify-between select-none cursor-pointer group relative"
+    className="w-[265px] sm:w-[360px] md:w-[400px] shrink-0 p-5 sm:p-6 md:p-7 rounded-2xl bg-white border border-[#d2eddb] shadow-sm hover:shadow-xl hover:border-emerald-300 hover:-translate-y-1 transition-all duration-300 mr-3.5 sm:mr-5 flex flex-col justify-between select-none cursor-pointer group relative"
   >
     {/* Floating click indicator */}
     <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity bg-emerald-50 text-emerald-700 p-1.5 rounded-lg border border-emerald-200 text-xs flex items-center gap-1 shadow-xs">
@@ -253,8 +253,8 @@ const SuccessStories = () => {
   const singleRowMarquee = [...filteredTestimonials, ...filteredTestimonials, ...filteredTestimonials];
 
   return (
-    <section id="stories" className="py-20 md:py-24 relative overflow-hidden bg-[#f3f9f6]">
-      <div className="max-w-7xl mx-auto px-6 mb-10">
+    <section id="stories" className="py-14 sm:py-20 md:py-24 relative overflow-hidden bg-[#f3f9f6]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-8 sm:mb-10">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-blue-700 mb-2">

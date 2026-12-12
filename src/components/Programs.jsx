@@ -4,8 +4,8 @@ import DepartmentIcon from './DepartmentIcon';
 
 const Programs = ({ onSelectDepartment }) => {
   return (
-    <section id="programs" className="py-20 md:py-24 relative bg-[#ebf6f0]/60 border-y border-[#d2eddb]">
-      <div className="max-w-7xl mx-auto px-6">
+    <section id="programs" className="py-14 sm:py-20 md:py-24 relative bg-[#ebf6f0]/60 border-y border-[#d2eddb]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="max-w-2xl mb-12 md:mb-14">
           <p className="text-xs font-semibold uppercase tracking-widest text-blue-700 mb-2">
             Training Departments

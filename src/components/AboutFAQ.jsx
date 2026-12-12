@@ -58,11 +58,11 @@ const AboutFAQ = () => {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section id="faq" className="py-20 md:py-24 bg-[#ebf6f0]/60 border-t border-[#d2eddb]">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid lg:grid-cols-12 gap-12 items-start">
+    <section id="faq" className="py-14 sm:py-20 md:py-24 bg-[#ebf6f0]/60 border-t border-[#d2eddb]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left: Mentorship Approach */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 min-w-0 space-y-6">
             <div>
               <p className="text-xs font-semibold uppercase tracking-widest text-blue-700 mb-2">
                 Our Coaching Approach
@@ -115,7 +115,7 @@ const AboutFAQ = () => {
           </div>
 
           {/* Right: FAQ Accordion */}
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-7 min-w-0">
             <div className="mb-6">
               <p className="text-xs font-semibold uppercase tracking-widest text-blue-700 mb-2">
                 Common Questions

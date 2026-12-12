@@ -44,20 +44,20 @@ const DepartmentPage = ({ department, onBack, onSelectDepartment }) => {
   };
 
   return (
-    <main className="pt-28 pb-20 min-h-screen bg-gradient-to-b from-[#eaf6ef] via-[#f3f9f6] to-[#ebf6f0]">
-      <div className="max-w-6xl mx-auto px-6">
+    <main className="pt-24 sm:pt-28 pb-16 sm:pb-20 min-h-screen bg-gradient-to-b from-[#eaf6ef] via-[#f3f9f6] to-[#ebf6f0]">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Back Navigation */}
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors mb-8 cursor-pointer group"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors mb-6 sm:mb-8 cursor-pointer group"
         >
           <FaArrowLeft size={12} className="group-hover:-translate-x-1 transition-transform" />
           Back to Courses Offered
         </button>
 
         {/* Department Hero Card */}
-        <div className="bg-white rounded-3xl p-7 sm:p-10 md:p-12 border border-[#d2eddb] shadow-xl shadow-slate-900/5 mb-10 relative overflow-hidden">
+        <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-10 md:p-12 border border-[#d2eddb] shadow-xl shadow-slate-900/5 mb-8 sm:mb-10 relative overflow-hidden">
           <div className="absolute -top-24 -right-24 w-72 h-72 bg-emerald-200/25 rounded-full blur-[90px] pointer-events-none"></div>
 
           <div className="relative z-10">
@@ -70,7 +70,7 @@ const DepartmentPage = ({ department, onBack, onSelectDepartment }) => {
               </div>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+            <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-3 sm:mb-4">
               {department.title}
             </h1>
 

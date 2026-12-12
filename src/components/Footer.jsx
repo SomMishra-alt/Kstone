@@ -102,8 +102,8 @@ const Footer = ({ onNavigateSection }) => {
   }, [activeDocKey]);
 
   return (
-    <footer id="contact" className="border-t border-[#cde8d6] bg-[#e6f4ec] pt-16 pb-8">
-      <div className="max-w-7xl mx-auto px-6">
+    <footer id="contact" className="border-t border-[#cde8d6] bg-[#e6f4ec] pt-12 sm:pt-16 pb-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="md:col-span-2">
             <a
