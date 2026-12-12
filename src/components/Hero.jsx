@@ -71,7 +71,7 @@ const Hero = ({ onSelectDepartment }) => {
                   </h2>
                 </div>
                 <span className="text-[11px] sm:text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-md shrink-0">
-                  2026 Batches
+                  2026 &amp; 2027 Batches
                 </span>
               </div>
 
